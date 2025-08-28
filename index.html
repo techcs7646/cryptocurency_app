@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cool Budget App</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1>💰 Budget Tracker</h1>
+    <div class="input-section">
+      <div>
+        <input id="budgetInput" type="number" placeholder="Enter your budget">
+        <button id="setBudgetBtn">Set Budget</button>
+      </div>
+      <div>
+        <input id="expenseDesc" type="text" placeholder="Expense description">
+        <input id="expenseAmount" type="number" placeholder="Expense amount">
+        <button id="addExpenseBtn">Add Expense</button>
+      </div>
+    </div>
+
+    <div class="summary">
+      <div class="card">
+        <i class="fas fa-wallet"></i>
+        <h2 id="totalBudget">$0.00</h2>
+        <p>Total Budget</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-shopping-cart"></i>
+        <h2 id="totalExpenses">$0.00</h2>
+        <p>Total Expenses</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-dollar-sign"></i>
+        <h2 id="balance">$0.00</h2>
+        <p>Remaining Balance</p>
+      </div>
+    </div>
+
+    <div class="expense-table">
+      <table id="expenseTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Description</th>
+            <th>Amount</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
